@@ -4,7 +4,7 @@ export type PostModal = {
   title: string;
   author: string;
   content: string;
-  excerpt: string;
+  excerpt: string; //sinopse
   coverImageUrl: string;
   published: true;
   createdAt: string;
