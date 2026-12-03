@@ -1,4 +1,4 @@
-import { formatDate } from "@/src/app/utils/formatDate";
+import { formatDate } from "@/src/utils/formatDate";
 import { PostProps } from "@/src/types/post";
 import Image from "next/image";
 import Link from "next/link";

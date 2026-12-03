@@ -17,9 +17,11 @@ export class JsonDataRepository implements PostRepositoryData {
     const { posts } = parsed;
     return posts;
   }
-  async findAll(): Promise<PostModal[]> {
-    // await this.timeoutSimulator();
+  async findAll(published?: boolean): Promise<PostModal[]> {
     const posts = await this.getData();
+    if (published) {
+      return posts.filter((post) => post.published);
+    }
     return posts;
   }
   async findUnique(id: string): Promise<PostModal> {
